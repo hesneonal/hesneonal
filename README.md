@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="img/banner.png" alt="Fitrah Neonal banner" width="100%">
+  <img src="img/banner.webp" alt="Fitrah Neonal banner" width="100%">
 </div>
 
 <p align="center">
